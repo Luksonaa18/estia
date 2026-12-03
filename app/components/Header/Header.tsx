@@ -69,7 +69,7 @@ const Header = () => {
               duration: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="fixed inset-0 z-60 flex h-screen flex-col bg-[#F7F3E9]"
+            className="fixed inset-0 z-900 flex h-screen flex-col bg-[#F7F3E9]"
           >
             <div className="flex h-20 items-center justify-between border-b border-[#E8DDC8] px-6 md:px-12">
               <div className="flex items-center gap-3">
