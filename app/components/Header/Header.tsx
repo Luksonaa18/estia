@@ -47,7 +47,11 @@ const Header = () => {
           </button>
           <div className="hidden md:flex flex-row items-center gap-4">
             {navItems.map((item) => (
-              <a className="text-white hover:text-[#EFC259] transition-all" key={item.id} href={item.href}>
+              <a
+                className="text-white hover:text-[#EFC259] transition-all"
+                key={item.id}
+                href={item.href}
+              >
                 {item.name}
               </a>
             ))}
@@ -65,7 +69,7 @@ const Header = () => {
               duration: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="fixed inset-0 z-[60] flex min-h-screen flex-col bg-[#F7F3E9]"
+            className="fixed inset-0 z-60 flex h-screen flex-col bg-[#F7F3E9]"
           >
             <div className="flex h-20 items-center justify-between border-b border-[#E8DDC8] px-6 md:px-12">
               <div className="flex items-center gap-3">
@@ -134,7 +138,7 @@ const Header = () => {
                 className="mt-10"
               >
                 <Link
-                  href="#contact"
+                  href="https://www.facebook.com/AestheticCentreEstia/?rdid=7KgAkvBbhtECD3a0"
                   onClick={closeMenu}
                   className="inline-flex items-center gap-4 bg-[#081807] px-7 py-4 text-sm tracking-wider text-[#EFC259] transition-all duration-300 hover:bg-[#19331A]"
                 >
